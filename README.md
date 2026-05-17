@@ -1,6 +1,6 @@
 # Semantic Git Conflict Resolver
 
-> **IBM Bob Hackathon Submission** - Revolutionizing Git merge workflows with AST-based semantic conflict resolution
+> Revolutionizing Git merge workflows with AST-based semantic conflict resolution
 
 ## 🎯 The Problem
 
@@ -40,26 +40,26 @@ function calculateTax(price) {
 🔄 **Automatic Merging** - Combines non-conflicting changes from both branches automatically  
 ⚡ **Zero Configuration** - Works as a drop-in Git merge driver  
 
-## 🤖 IBM Bob Integration
+## 🏗️ Technical Implementation
 
-This project was built with significant assistance from **IBM Bob**, which played a crucial role in:
+This project leverages advanced AST analysis techniques:
 
 ### 1. **Complex AST Traversal Algorithm**
-IBM Bob helped design and implement the sophisticated tree-walking algorithm that:
+The sophisticated tree-walking algorithm:
 - Recursively traverses Abstract Syntax Trees
 - Identifies significant nodes (functions, classes, methods, declarations)
 - Generates unique identifiers for logical code entities
 - Compares AST structures across three versions (base, branch A, branch B)
 
-### 2. **Synthetic Training Data Generation**
-IBM Bob created realistic test scenarios including:
+### 2. **Comprehensive Test Coverage**
+Includes realistic test scenarios:
 - Function parameter additions with non-overlapping logic
 - Object property modifications in different branches
 - Class method additions without conflicts
 - Edge cases for conflict detection
 
 ### 3. **web-tree-sitter Integration**
-IBM Bob provided expertise in:
+Implements best practices for:
 - Proper async initialization patterns for WASM modules
 - Correct API usage for tree-sitter's Node.js bindings
 - Error handling and debugging strategies
@@ -274,15 +274,8 @@ This is a hackathon project, but contributions are welcome! Areas for improvemen
 
 MIT License - Feel free to use and modify for your projects!
 
-## 🏆 Hackathon Submission
-
-**Project**: Semantic Git Conflict Resolver  
-**Category**: Developer Tools / Productivity  
-**Technology**: AST Analysis, WASM, tree-sitter  
-**AI Assistant**: IBM Bob (AST algorithm design, test data generation, integration guidance)
-
 ---
 
-**Built with ❤️ and IBM Bob for the IBM Hackathon**
+**Built with ❤️ for developers everywhere**
 
 *Solving real developer pain points, one semantic merge at a time.*
