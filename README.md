@@ -275,6 +275,6 @@ MIT License - Feel free to use and modify for your projects!
 
 ---
 
-**Built with ❤️ for developers everywhere**
+**Built with ❤️ for anyone bored**
 
-*Solving real developer pain points, one semantic merge at a time.*
+
