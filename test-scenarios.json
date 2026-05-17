@@ -1,0 +1,20 @@
+[
+  {
+    "scenarioName": "Function Parameter Addition",
+    "base": "function calculatePrice(quantity, unitPrice) {\n  const subtotal = quantity * unitPrice;\n  return subtotal;\n}",
+    "branchA": "function calculatePrice(quantity, unitPrice, discount) {\n  const subtotal = quantity * unitPrice;\n  const discountAmount = subtotal * discount;\n  return subtotal - discountAmount;\n}",
+    "branchB": "function calculatePrice(quantity, unitPrice) {\n  const subtotal = quantity * unitPrice;\n  const tax = subtotal * 0.08;\n  return subtotal + tax;\n}"
+  },
+  {
+    "scenarioName": "Object Property Modifications",
+    "base": "const config = {\n  apiUrl: 'https://api.example.com',\n  timeout: 5000,\n  retries: 3\n};\n\nfunction fetchData(endpoint) {\n  return fetch(config.apiUrl + endpoint);\n}",
+    "branchA": "const config = {\n  apiUrl: 'https://api.example.com',\n  timeout: 5000,\n  retries: 3,\n  headers: {\n    'Content-Type': 'application/json'\n  }\n};\n\nfunction fetchData(endpoint) {\n  return fetch(config.apiUrl + endpoint);\n}",
+    "branchB": "const config = {\n  apiUrl: 'https://api.example.com',\n  timeout: 5000,\n  retries: 3\n};\n\nfunction fetchData(endpoint) {\n  return fetch(config.apiUrl + endpoint, {\n    timeout: config.timeout\n  });\n}"
+  },
+  {
+    "scenarioName": "Class Method Addition",
+    "base": "class UserManager {\n  constructor() {\n    this.users = [];\n  }\n\n  addUser(user) {\n    this.users.push(user);\n  }\n\n  getUsers() {\n    return this.users;\n  }\n}",
+    "branchA": "class UserManager {\n  constructor() {\n    this.users = [];\n  }\n\n  addUser(user) {\n    this.users.push(user);\n  }\n\n  removeUser(userId) {\n    this.users = this.users.filter(u => u.id !== userId);\n  }\n\n  getUsers() {\n    return this.users;\n  }\n}",
+    "branchB": "class UserManager {\n  constructor() {\n    this.users = [];\n  }\n\n  addUser(user) {\n    this.users.push(user);\n  }\n\n  getUsers() {\n    return this.users;\n  }\n\n  getUserById(userId) {\n    return this.users.find(u => u.id === userId);\n  }\n}"
+  }
+]
