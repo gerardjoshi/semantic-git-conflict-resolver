@@ -1,6 +1,5 @@
 # Semantic Git Conflict Resolver
 
-> Revolutionizing Git merge workflows with AST-based semantic conflict resolution
 
 ## 🎯 The Problem
 
